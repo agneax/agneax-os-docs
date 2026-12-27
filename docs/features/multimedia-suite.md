@@ -2,14 +2,17 @@
 
 Agneax OS includes lightweight, native media applications built with Agneax UI for distraction-free entertainment and capture.
 
-![AgneaX Camera Live Action](../../static/clips/clip_03_security_music_pdf_store.gif)
-*Figure F.9: Live webcam preview and instant snapshot capture. ([Watch HD Video](../../static/clips/clip_03_security_music_pdf_store.mp4))*
+![AgneaX Video Player & Image Viewer](../../static/clips/clip_05_video_player_and_image_viewer.gif)
+*Figure F.9: Hardware Video Player and Image Viewer in action. ([Watch HD Video](../../static/clips/clip_05_video_player_and_image_viewer.mp4))*
 
-![AgneaX Screenshot Utility](../../static/clips/clip_03_security_music_pdf_store.gif)
-*Figure F.10: Interactive region selection with real-time screen magnifier. ([Watch HD Video](../../static/clips/clip_03_security_music_pdf_store.mp4))*
+![AgneaX Video Player](../../static/img/17_multimedia_videoplayer.png)
+*Figure F.10: AgneaX Video Player with playback controls and volume slider.*
+
+![AgneaX Image Viewer](../../static/img/18_multimedia_imageviewer.png)
+*Figure F.11: AgneaX Image Viewer with zoom, rotation, filmstrip, and quick actions.*
 
 ![Raagnix Music Player](../../static/img/08_raagnix_music_player.png)
-*Figure F.11: Raagnix — default local & streaming music player with system Light/Dark and accent theme integration.*
+*Figure F.12: Raagnix — default local & streaming music player with system Light/Dark and accent theme integration.*
 
 ## Included Applications
 

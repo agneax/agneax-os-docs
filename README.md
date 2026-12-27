@@ -265,11 +265,18 @@ Watch the smooth interactions, physics-based animations, and real desktop featur
   <tr>
     <td width="50%">
       <h4 align="center">🎬 Hardware Video Player</h4>
-      <img src="static/img/08_raagnix_music_player.png" alt="Video Player" width="100%"/>
+      <img src="static/img/17_multimedia_videoplayer.png" alt="Video Player" width="100%"/>
     </td>
     <td width="50%">
       <h4 align="center">🖼️ Fast Responsive Image Viewer</h4>
-      <img src="static/img/09_inkflare_pdf_studio.png" alt="Image Viewer" width="100%"/>
+      <img src="static/img/18_multimedia_imageviewer.png" alt="Image Viewer" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h4>🎞️ Video Player &amp; Image Viewer in Action (10s Showcase)</h4>
+      <img src="static/clips/clip_05_video_player_and_image_viewer.gif" alt="Video Player and Image Viewer" width="75%"/>
+      <p align="center"><a href="static/clips/clip_05_video_player_and_image_viewer.mp4">▶️ Watch HD Clip (720p)</a></p>
     </td>
   </tr>
   <tr>
