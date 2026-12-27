@@ -2,13 +2,13 @@
 
 A central control panel that makes hardware and system configuration effortless.
 
-![AgneaX Settings Customization](../../static/clips/clip_06_settings_customization.gif)
-*Figure F.5: Navigating Wi-Fi scanning, Appearance themes, Display resolution, and System specifications. ([Watch HD Video](../../static/clips/clip_06_settings_customization.mp4))*
+![AgneaX Settings Customization](../../static/clips/clip_02_launcher_and_settings.gif)
+*Figure F.5: Navigating Wi-Fi scanning, Appearance themes, Display resolution, and System specifications. ([Watch HD Video](../../static/clips/clip_02_launcher_and_settings.mp4))*
 
-![AgneaX Settings Appearance](../../static/img/16_settings_appearance_theme.png)
+![AgneaX Settings Appearance](../../static/img/06_settings_appearance.png)
 *Figure F.5b: Appearance customization showing Light/Dark mode and accent color choices.*
 
-![AgneaX Settings Widgets](../../static/img/35_settings_widgets_panel.png)
+![AgneaX Settings Widgets](../../static/img/05_settings_widgets_panel.png)
 *Figure F.5c: Personalize → Widgets panel with live Desktop Widget Preview and 2×2 OptionCard toggles.*
 
 ## Core Configuration Modules

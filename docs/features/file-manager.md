@@ -2,10 +2,10 @@
 
 Agneax File Manager offers streamlined file organization with speed and clarity.
 
-![AgneaX File Manager Navigation](../../static/clips/clip_05_file_manager_navigation.gif)
-*Figure F.4: Live directory navigation, sidebar places switching, and context menu actions. ([Watch HD Video](../../static/clips/clip_05_file_manager_navigation.mp4))*
+![AgneaX File Manager Navigation](../../static/clips/clip_04_productivity_files_terminal_calc.gif)
+*Figure F.4: Live directory navigation, sidebar places switching, and context menu actions. ([Watch HD Video](../../static/clips/clip_04_productivity_files_terminal_calc.mp4))*
 
-![AgneaX File Manager Home View](../../static/img/12_file_manager_home.png)
+![AgneaX File Manager Home View](../../static/img/11_file_manager_home.png)
 *Figure F.4b: Clean home folder overview with default user directories.*
 
 ## Highlights

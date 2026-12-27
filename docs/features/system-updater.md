@@ -2,7 +2,7 @@
 
 The **Agneax System Updater** ensures your computer stays secure, stable, and up to date without complicated terminal commands.
 
-![AgneaX System Updater](../../static/img/20_system_updater_main.png)
+![AgneaX System Updater](../../static/img/10_agni_store_hub.png)
 *Figure F.7: AgneaX System Updater checking official repositories for packages and upgrades.*
 
 ## Features

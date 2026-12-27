@@ -2,10 +2,10 @@
 
 Agneax OS features the AppMotor runtime engine that pre-loads essential system libraries into memory for near-instantaneous application launches.
 
-![AgneaX Calculator in Action](../../static/clips/clip_07_calculator_interaction.gif)
-*Figure F.6: Live interactive calculation demonstrating instant button feedback and arithmetic evaluation. ([Watch HD Video](../../static/clips/clip_07_calculator_interaction.mp4))*
+![AgneaX Calculator in Action](../../static/clips/clip_04_productivity_files_terminal_calc.gif)
+*Figure F.6: Live interactive calculation demonstrating instant button feedback and arithmetic evaluation. ([Watch HD Video](../../static/clips/clip_04_productivity_files_terminal_calc.mp4))*
 
-![AgneaX Calculator Result](../../static/img/23_calculator_in_action.png)
+![AgneaX Calculator Result](../../static/img/14_calculator_app.png)
 *Figure F.6b: High-precision scientific and basic calculation interface.*
 
 ## Core Architecture Advantages

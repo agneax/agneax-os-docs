@@ -2,8 +2,8 @@
 
 The launcher and dock form the navigational core of Agneax OS.
 
-![AgneaX Dock Magnification Motion](../../static/clips/clip_01_dock_magnification.gif)
-*Figure F.1: Live demonstration of AgneaX Dock with smooth cursor magnification physics. ([Watch HD Video](../../static/clips/clip_01_dock_magnification.mp4))*
+![AgneaX Dock Magnification Motion](../../static/clips/clip_01_desktop_widgets_shimmer_and_dock.gif)
+*Figure F.1: Live demonstration of AgneaX Dock with smooth cursor magnification physics. ([Watch HD Video](../../static/clips/clip_01_desktop_widgets_shimmer_and_dock.mp4))*
 
 ## The Dock
 
@@ -16,8 +16,8 @@ The launcher and dock form the navigational core of Agneax OS.
 
 ## The Launcher
 
-![Launcher Fast Search Motion](../../static/clips/clip_02_app_launcher_search.gif)
-*Figure F.2: Live application launcher opening with background blur and instant type-to-search filtering. ([Watch HD Video](../../static/clips/clip_02_app_launcher_search.mp4))*
+![Launcher Fast Search Motion](../../static/clips/clip_02_launcher_and_settings.gif)
+*Figure F.2: Live application launcher opening with background blur and instant type-to-search filtering. ([Watch HD Video](../../static/clips/clip_02_launcher_and_settings.mp4))*
 
 - **Categorized Grid**: Clean pagination with logical grouping of installed software.
 - **Type-to-Search**: Start typing immediately upon pressing the `Super` key to find programs, files, or settings.

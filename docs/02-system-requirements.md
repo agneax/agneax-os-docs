@@ -2,7 +2,7 @@
 
 Ensure your hardware meets the following specifications before installing Agneax OS.
 
-![System Specifications](../static/img/18_settings_about_system.png)
+![System Specifications](../static/img/15_task_manager_monitor.png)
 *Figure 2.1: System specifications and hardware overview inside AgneaX System Settings.*
 
 ## Minimum Hardware Requirements

@@ -8,7 +8,7 @@
 
 AgneaX OS is a **complete, modern Linux desktop operating system** built for real people — not just developers. Whether you're a student doing assignments, a professional managing work, a creative editing photos, or someone who simply wants a computer that feels fast and clean — AgneaX OS is designed for you.
 
-![AgneaX OS Clean Desktop](../static/img/01_clean_desktop_pure.png)
+![AgneaX OS Clean Desktop](../static/img/01_desktop_clean_widgets.png)
 *Figure 1.1: AgneaX OS clean desktop environment with persistent status bar and floating dock.*
 
 Built on top of **AgneaX OS base**, AgneaX brings a modern, elegant visual experience with the freedom and power of Linux. You get a beautiful, cohesive interface out of the box — no tweaking required.

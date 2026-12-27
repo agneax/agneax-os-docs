@@ -2,10 +2,10 @@
 
 The **Agneax Package Installer** allows users to easily install software packages downloaded from the web.
 
-![AgneaX Package Installer](../../static/img/19_package_installer_main.png)
+![AgneaX Package Installer](../../static/img/16_deb_installer.png)
 *Figure F.8: AgneaX Package Installer reviewing package information, version, and dependencies.*
 
-![Agni Store](../../static/img/34_agni_store_hub.png)
+![Agni Store](../../static/img/10_agni_store_hub.png)
 *Figure F.8b: Agni Store — unified graphical software hub with custom desktop application catalog and APT integration.*
 
 ## Highlights

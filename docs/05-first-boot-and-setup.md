@@ -2,7 +2,7 @@
 
 After restarting your computer, Agneax OS boots from your internal drive into the display manager.
 
-![AgneaX Desktop First Boot](../static/img/01_clean_desktop_pure.png)
+![AgneaX Desktop First Boot](../static/img/01_desktop_clean_widgets.png)
 *Figure 5.1: First boot into the AgneaX OS desktop session.*
 
 ## Logging In
@@ -20,7 +20,7 @@ After restarting your computer, Agneax OS boots from your internal drive into th
 - Select your Wi-Fi network from the list, type your password, and click **Connect**.
 - If you use wired Ethernet, connection occurs automatically.
 
-![Network Connection Panel](../static/img/15_settings_overview_wifi.png)
+![Network Connection Panel](../static/img/05_settings_widgets_panel.png)
 *Figure 5.2: Wi-Fi network device scan and network selection dialog.*
 
 ### 2. Check for System Updates
@@ -30,7 +30,7 @@ Keeping your system updated guarantees you have the newest security fixes and dr
 3. Click **Check for Updates**.
 4. If updates are available, click **Update All** and allow the process to finish.
 
-![System Updater](../static/img/20_system_updater_main.png)
+![System Updater](../static/img/10_agni_store_hub.png)
 *Figure 5.3: AgneaX System Updater checking official repositories.*
 
 ### 3. Adjust Display & Scaling
@@ -46,7 +46,7 @@ If you have a high-resolution (HiDPI or 4K) monitor:
 3. Select your system accent color.
 4. Browse and select your favorite wallpaper from the curated Agneax collection.
 
-![Appearance Settings Panel](../static/img/16_settings_appearance_theme.png)
+![Appearance Settings Panel](../static/img/06_settings_appearance.png)
 *Figure 5.4: Theme customizer with dark/light mode toggle and accent color palette.*
 
 Next: [06. Desktop Tour](06-desktop-tour.md)

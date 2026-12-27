@@ -2,10 +2,10 @@
 
 A GPU-accelerated terminal emulator designed for blazing fast performance and low-latency command line workflows.
 
-![AgneaX Terminal in Action](../../static/clips/clip_04_terminal_commands.gif)
-*Figure F.3: Live terminal session executing Linux kernel and system status diagnostics. ([Watch HD Video](../../static/clips/clip_04_terminal_commands.mp4))*
+![AgneaX Terminal in Action](../../static/clips/clip_04_productivity_files_terminal_calc.gif)
+*Figure F.3: Live terminal session executing Linux kernel and system status diagnostics. ([Watch HD Video](../../static/clips/clip_04_productivity_files_terminal_calc.mp4))*
 
-![AgneaX Terminal OS Release](../../static/img/10_terminal_kernel_os_release.png)
+![AgneaX Terminal OS Release](../../static/img/12_terminal_window.png)
 *Figure F.3b: Static inspection of AgneaX OS release and Linux Kernel 6.8.*
 
 ## Key Capabilities
