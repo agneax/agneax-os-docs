@@ -192,10 +192,29 @@ Watch the smooth interactions, physics-based animations, and real desktop featur
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <h4>✂️ Precision Screenshot & Screen Magnifier</h4>
+      <h4>✂️ Precision Screenshot, Screen Recorder &amp; Magnifier</h4>
       <img src="static/clips/clip_11_screenshot_utility.gif" alt="Screenshot Utility" width="75%"/>
-      <p align="center"><em>Custom rectangular region selection with real-time pixel magnifier for exact grabs.</em><br/>
+      <p align="center"><em>Custom rectangular region selection, real-time pixel magnifier, and built-in Screen Recorder with microphone toggle.</em><br/>
       <a href="static/clips/clip_11_screenshot_utility.mp4">▶️ Watch Full HD Clip (1080p)</a></p>
+    </td>
+  </tr>
+</table>
+
+### ✨ New in Beta v4+: Desktop Widgets &amp; Integrated App Ecosystem
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h4>🧩 Glassmorphic Desktop Widgets &amp; Startup Shimmer</h4>
+      <img src="static/clips/clip_12_desktop_widgets_shimmer.gif" alt="Desktop Widgets Shimmer" width="100%"/>
+      <p align="center"><em>Enabled desktop widgets render a smooth shimmer skeleton wave on startup before revealing Clock &amp; Weather (12h/24h synced), Activity Rings, Now Playing, and Quick Notes.</em><br/>
+      <a href="static/clips/clip_12_desktop_widgets_shimmer.mp4">▶️ Watch HD Clip</a></p>
+    </td>
+    <td width="50%" align="center">
+      <h4>🛡️ Native Security, Media, PDF &amp; Store Suite</h4>
+      <img src="static/clips/clip_13_agneax_new_apps_showcase.gif" alt="AgneaX New Apps Showcase" width="100%"/>
+      <p align="center"><em>Pre-installed Agni Security, Raagnix Music Player, InkFlare PDF Studio, Agni Store, and redesigned Settings → Widgets.</em><br/>
+      <a href="static/clips/clip_13_agneax_new_apps_showcase.mp4">▶️ Watch HD Clip (720p)</a></p>
     </td>
   </tr>
 </table>
@@ -253,6 +272,42 @@ Watch the smooth interactions, physics-based animations, and real desktop featur
       <img src="static/img/22_multimedia_imageviewer.png" alt="Image Viewer" width="100%"/>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h4 align="center">🧩 Floating Desktop Widgets</h4>
+      <img src="static/img/28_desktop_widgets.png" alt="Desktop Widgets" width="100%"/>
+    </td>
+    <td width="50%">
+      <h4 align="center">✨ Startup Shimmer Skeleton</h4>
+      <img src="static/img/29_widgets_startup_shimmer.png" alt="Widgets Startup Shimmer" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4 align="center">🛡️ Agni Security Hub</h4>
+      <img src="static/img/30_agni_security_hub.png" alt="Agni Security" width="100%"/>
+    </td>
+    <td width="50%">
+      <h4 align="center">🎵 Raagnix Music Player</h4>
+      <img src="static/img/31_raagnix_music_player.png" alt="Raagnix" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4 align="center">📄 InkFlare PDF Workspace</h4>
+      <img src="static/img/33_inkflare_pdf_studio.png" alt="InkFlare" width="100%"/>
+    </td>
+    <td width="50%">
+      <h4 align="center">🛍️ Agni Store</h4>
+      <img src="static/img/34_agni_store_hub.png" alt="Agni Store" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h4 align="center">⚙️ Settings → Personalize → Widgets</h4>
+      <img src="static/img/35_settings_widgets_panel.png" alt="Settings Widgets Panel" width="75%"/>
+    </td>
+  </tr>
 </table>
 
 </div>
@@ -291,6 +346,8 @@ AgneaX OS is structured like a modern high-performance building—cleanly layere
 │  🗂️ Files   🖥️ Terminal   🧮 Calculator   📷 Camera              │
 │  🖼️ Images  🎬 Video      ✍️ Text Writer  📦 Pkg Installer       │
 │  ⚙️ Settings  🔄 Updater  📸 Screenshot   🚀 App Launcher        │
+│  🧩 Widgets  🛡️ Agni Sec   🎵 Raagnix     📄 InkFlare            │
+│  🛍️ Agni Store  📡 Quick Sender                                  │
 └──────────────────────────────┬──────────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────────┐

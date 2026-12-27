@@ -59,6 +59,21 @@ Click the launcher icon on the far left of the dock (or press the `Super` / `Win
 
 - **Instant Search**: Type the name of any application or setting to search instantly.
 - **Categorization**: Switch between All Applications, Productivity, Internet, Multimedia, and System Utilities.
+- **Bi-Directional Swipe**: Smooth left-to-right and right-to-left touch/trackpad grid paging.
 - **Fast Actions**: Right-click any application to pin it to your dock or desktop.
+
+---
+
+## 5. Desktop Widgets
+
+AgneaX OS includes floating glassmorphic desktop widgets pinned to the desktop layer:
+
+![Widgets Startup Shimmer](../static/clips/clip_12_desktop_widgets_shimmer.gif)
+*Figure 6.4: Startup shimmer skeleton transition into live Clock & Weather, Activity Rings System Monitor, Now Playing, and Quick Notes widgets.*
+
+- **Startup Shimmer**: On OS boot or restart, enabled widgets display a sleek shimmer skeleton wave before cross-fading into live data.
+- **Clock & Weather**: Automatically syncs 12-hour / 24-hour format with **Settings → Date & Time**.
+- **System Monitor**: Real-time Activity Rings for CPU, RAM, and Disk usage alongside live network speeds.
+- **Customization**: Toggle widgets, lock positions, or set your weather city from **Settings → Personalize → Widgets** (or right-click any widget).
 
 Next: [Module Features Overview](features/desktop-environment.md)

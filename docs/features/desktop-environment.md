@@ -12,4 +12,6 @@ The Agneax Desktop environment pairs a hardware-accelerated KWin window manager 
 
 - **KWin-Based Window Management**: Proven Linux window manager handling virtual desktops, window snapping, and edge gestures.
 - **Drop Shadows & Translucency**: High-definition GPU shadows and Gaussian blur beneath floating panels and active windows.
+- **Desktop Widgets Layer**: `agneax-widgets` renders glassmorphic widgets strictly on the desktop layer (`KeepBelow`), with startup shimmer animations and real-time `AgniUI.Theme` Light/Dark and accent sync.
+- **Precision X11 Tooltips**: `AgniUI.PopupTips` binds background, blur, and label geometry directly to `targetWidth` / `targetHeight` with X11 min/max size hints so edge tooltips (`user (Logout)`, `Launcher`) render cleanly without clipping.
 - **Multi-Monitor Awareness**: Separate status panels and wallpaper management for each connected display.

@@ -8,8 +8,14 @@ Agneax OS includes lightweight, native media applications built with Agneax UI f
 ![AgneaX Screenshot Utility](../../static/clips/clip_11_screenshot_utility.gif)
 *Figure F.10: Interactive region selection with real-time screen magnifier. ([Watch HD Video](../../static/clips/clip_11_screenshot_utility.mp4))*
 
+![Raagnix Music Player](../../static/img/31_raagnix_music_player.png)
+*Figure F.11: Raagnix — default local & streaming music player with system Light/Dark and accent theme integration.*
+
 ## Included Applications
 
+- **Raagnix (Default Music Player)**:
+  - Full-drive local audio indexing with automatic theme & accent color integration.
+  - Integrated with the Desktop Now Playing widget via MPRIS2.
 - **Image Viewer**:
   - Instant image loading with smooth zoom and pan controls.
   - Image rotation, flipping, and full-screen slideshow presentation modes.
@@ -20,5 +26,5 @@ Agneax OS includes lightweight, native media applications built with Agneax UI f
   - Subtitle auto-detection and audio track selection.
 - **Camera**:
   - Fast webcam access for photo capture and video recording.
-- **Screenshot Tool**:
-  - Fullscreen, active window, and custom rectangular area screen grabs.
+- **Screenshot & Screen Recorder**:
+  - Fullscreen, active window, and custom rectangular area screen grabs, plus built-in screen recording with microphone control.
