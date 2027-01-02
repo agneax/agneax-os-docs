@@ -1,4 +1,4 @@
-﻿# 03. Download and Verify the ISO
+# 03. Download and Verify the ISO
 
 Follow these steps to obtain and authenticate the official Agneax OS installation media.
 
@@ -6,8 +6,8 @@ Follow these steps to obtain and authenticate the official Agneax OS installatio
 
 ## Step 1: Download the Installation Image
 
-1. Open your web browser and navigate to the official [Agneax OS Releases Page](https://github.com/agneax/os-build/releases).
-2. Locate the latest release (e.g., `beta-v4.5`).
+1. Open your web browser and navigate to the official [Agneax OS Releases Page](https://github.com/agneax/agneax-os-docs/releases).
+2. Locate the latest release (e.g., `agneax-beta-v4.5`).
 3. Under the **Assets** section, download:
    - `AgneaX-beta-v4.5-amd64.iso`
    - `AgneaX-beta-v4.5-amd64.iso.sha256`
