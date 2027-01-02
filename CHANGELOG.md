@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v0.4.5-beta] - 2027-01-02
+
+### Added
+- **Liquid Time Screen Saver (`screen-saver` `v0.1.2`)**: Hardware-accelerated Rust (`wgpu`) fluid particle clock screen saver with automatic idle launch via Settings → Display and Power Manager (`agneax-core` `1.0.16-1`, `agneax-settings` `0.9.24-1`).
+- **Always On Display (`agneax-screenlocker` `0.7.5-1`)**: OLED-black low-power lockscreen clock mode (`--aod`) configurable from Settings → Display.
+- **Face Biometric Lock (`agneax-screenlocker` `0.7.4-1`)**: Illumination-invariant DoG+Sobel+LBP face recognition with live circular enrollment preview (`--preview`), strict `passwd -S` password gate, and escalating wrong-password lockout.
+- **Power & Session Hub (`agneax-core` `1.0.14-1`)**: Redesigned glassmorphic shutdown, reboot, suspend, and logout overlay.
+- **SDDM Glassmorphic Login Theme (`agneax-sddm-theme`)**: Unified boot login screen matching the AgneaX OS lockscreen aesthetic.
+- **UEFI Secure Boot ISO Support**: Hybrid ISO packaged with Microsoft-signed `shimx64.efi.signed` (`BOOTx64.EFI`), Canonical-signed `gcdx64.efi.signed` (`grubx64.efi`), and `mmx64.efi`.
+
+### Fixed
+- **Calamares Installer**: Restored native Ubuntu 24.04 `calamares` package, desktop launcher (`calamares.desktop`), and Polkit/X11 environment handling in `calamares-launcher`.
+- **Google Chrome Sandbox**: Added `/etc/apparmor.d/google-chrome-stable` `userns` profile so Chrome launches cleanly with `kernel.apparmor_restrict_unprivileged_userns = 1` enabled.
+- **Desktop Widgets (`agneax-widgets` `1.0.13-1`, `agneax-dock` `1.0.4-1`, `agneax-kwin-plugins` `0.8.4-1`)**: Excluded widgets from launcher, dock taskbar, and `Alt+Tab` switcher while remaining visible on `Super+D` (Show Desktop), with rounded `QRegion` X11 corner masking.
+
+---
+
 ## [v0.4.0-beta] - 2026-12-27
 
 ### Added

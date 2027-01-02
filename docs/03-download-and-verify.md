@@ -6,11 +6,13 @@ Follow these steps to obtain and authenticate the official Agneax OS installatio
 
 ## Step 1: Download the Installation Image
 
-1. Open your web browser and navigate to the official [Agneax OS Releases Page](https://github.com/agneax/agneax-os-docs/releases).
-2. Locate the latest stable release (e.g., `v0.1.0`).
+1. Open your web browser and navigate to the official [Agneax OS Releases Page](https://github.com/agneax/os-build/releases).
+2. Locate the latest release (e.g., `beta-v4.5`).
 3. Under the **Assets** section, download:
-   - `agneax-os-v0.1.0-amd64.iso`
-   - `SHA256SUMS.txt`
+   - `AgneaX-beta-v4.5-amd64.iso`
+   - `AgneaX-beta-v4.5-amd64.iso.sha256`
+
+> **UEFI Secure Boot**: `AgneaX-beta-v4.5-amd64.iso` and newer releases include signed UEFI Secure Boot (`shimx64.efi.signed` + `gcdx64.efi.signed`) and boot cleanly with Secure Boot enabled.
 
 ## Step 2: Verify File Integrity
 

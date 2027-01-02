@@ -13,7 +13,8 @@ A central control panel that makes hardware and system configuration effortless.
 
 ## Core Configuration Modules
 
-- **Displays**: Resolution, multi-monitor arrangement, and refresh rate controls.
+- **Displays**: Resolution, multi-monitor arrangement, refresh rate controls, **Always On Display**, and **Liquid Time Screen Saver** idle auto-start.
+- **Security & Biometrics**: Face ID enrollment with live circular camera preview and lockscreen integration.
 - **Network & Connectivity**: Manage Wi-Fi connections, simultaneous Hotspot, VPN tunnels, and Bluetooth peripherals.
 - **Appearance**: Seamless switching between Light and Dark themes, with customizable accent colors propagated in real time across native apps and widgets.
 - **Widgets**: Enable or disable Clock & Weather, System Monitor, Now Playing, and Quick Notes; lock desktop positions; and configure weather city.
